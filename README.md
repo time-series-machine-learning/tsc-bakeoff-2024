@@ -33,9 +33,11 @@ FloodModeling3_disc datasets.
 The category folders hold results on the 112 UCR datasets. Together they are used for
 Table 14 and Figures 39, 43 and 46. Each results file is named
 `<classifier>_<metric>.csv`, where the metric is accuracy, balanced accuracy (`balacc`),
-AUROC or negative log likelihood (`logloss`), and has one row per dataset and one
-column per resample. `MR` is MultiROCKET, and `WEASEL-1` and `WEASEL-2` are WEASEL v1.0
-and v2.0.
+AUROC, negative log likelihood (`logloss`) or F1 (`f1`), and has one row per dataset and
+one column per resample. F1 is the class-frequency weighted F1 score across all classes
+on every dataset, including two-class problems (matching `tsml-eval` 0.2.1; newer
+versions of `tsml-eval` use binary F1 with the minority class as positive on two-class
+problems). `MR` is MultiROCKET, and `WEASEL-1` and `WEASEL-2` are WEASEL v1.0 and v2.0.
 
 ## Datasets
 
